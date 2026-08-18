@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Music Centre</title>
+  <meta name="description" content="Chính sách quyền riêng tư của ứng dụng Music Centre.">
+  <style>
+    :root {
+      --bg: #f3f7f5;
+      --surface: #ffffff;
+      --text: #101614;
+      --muted: #4a5c57;
+      --primary: #0f6b5c;
+      --line: #d7e3de;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101614;
+        --surface: #18201d;
+        --text: #e8f0ed;
+        --muted: #b7c7c2;
+        --primary: #7dd3c0;
+        --line: #2a3833;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 28px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    h2 { margin: 32px 0 10px; font-size: 1.2rem; }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); }
+    a { color: var(--primary); }
+    .lang {
+      display: inline-block;
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--primary);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 8px 24px 20px;
+      margin-bottom: 16px;
+    }
+    ul { padding-left: 1.2rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="lang">Music Centre</div>
+      <h1>Chính sách quyền riêng tư</h1>
+      <p class="muted">Privacy Policy · Cập nhật: 18 tháng 8, 2026</p>
+      <p>
+        Ứng dụng <strong>Music Centre</strong> (gói <code>com.sopa.music_centre</code>)
+        do <strong>Việt Dương</strong> phát triển. Đây là trình phát nhạc offline trên thiết bị Android.
+        Chính sách này mô tả dữ liệu ứng dụng xử lý.
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Tóm tắt</h2>
+      <ul>
+        <li>Music Centre <strong>không thu thập</strong> tài khoản, email, vị trí hay dữ liệu nhận dạng để gửi lên máy chủ của chúng tôi.</li>
+        <li>Ứng dụng <strong>không sao chép</strong> file nhạc vào bộ nhớ riêng; chỉ tham chiếu file audio sẵn có trên máy qua MediaStore.</li>
+        <li>Tùy chọn trong app (ví dụ bài hát yêu thích) được lưu <strong>cục bộ trên thiết bị</strong>.</li>
+        <li>Chúng tôi <strong>không dùng quảng cáo</strong> và <strong>không tích hợp SDK phân tích</strong> bên thứ ba trong phiên bản hiện tại.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Dữ liệu trên thiết bị</h2>
+      <p>Khi bạn cấp quyền, ứng dụng có thể đọc:</p>
+      <ul>
+        <li>Metadata thư viện nhạc: tên bài, nghệ sĩ, album, thể loại, thời lượng, đường dẫn/URI, ảnh bìa nhúng trong file.</li>
+        <li>Danh sách yêu thích và trạng thái phát (hàng chờ, shuffle, repeat) lưu trên máy.</li>
+      </ul>
+      <p>Dữ liệu này không được tải lên máy chủ của nhà phát triển.</p>
+    </section>
+
+    <section>
+      <h2>3. Quyền hệ thống</h2>
+      <ul>
+        <li><strong>Nhạc và âm thanh / Bộ nhớ</strong> — quét và phát file audio (MP3, FLAC, M4A, AAC, …).</li>
+        <li><strong>Thông báo</strong> — hiện điều khiển phát nhạc trên thanh thông báo và màn hình khóa.</li>
+        <li><strong>Dịch vụ nền (media playback)</strong> — tiếp tục phát khi ẩn app hoặc tắt màn hình.</li>
+      </ul>
+      <p>Bạn có thể thu hồi quyền trong Cài đặt Android. Nếu thu hồi quyền đọc nhạc, thư viện sẽ trống cho đến khi cấp lại.</p>
+    </section>
+
+    <section>
+      <h2>4. Dịch vụ hệ thống Android</h2>
+      <p>
+        Phát nhạc dùng MediaSession của Android nên hệ điều hành có thể hiện điều khiển trên thông báo,
+        màn hình khóa, Android Auto, tai nghe Bluetooth hoặc nút media. Đây là hành vi của thiết bị,
+        không phải việc chúng tôi gửi dữ liệu ra ngoài app.
+      </p>
+      <p>
+        Sao lưu Android (nếu bạn bật sao lưu thiết bị) có thể gồm dữ liệu cục bộ của app, theo cài đặt Google/nhà sản xuất.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Trẻ em</h2>
+      <p>
+        Music Centre không dành riêng cho trẻ em dưới 13 tuổi và không cố ý thu thập thông tin cá nhân của trẻ.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Thay đổi chính sách</h2>
+      <p>
+        Nếu chính sách thay đổi, ngày cập nhật ở đầu trang sẽ được chỉnh. Bản mới có hiệu lực khi được đăng tại URL này.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Liên hệ</h2>
+      <p>
+        Nhà phát triển: Việt Dương<br>
+        GitHub:
+        <a href="https://github.com/v13tdu0119">github.com/v13tdu0119</a>
+      </p>
+    </section>
+
+    <section>
+      <div class="lang">English</div>
+      <h2>Privacy Policy (English)</h2>
+      <p>
+        <strong>Music Centre</strong> (<code>com.sopa.music_centre</code>) is an offline Android music player
+        developed by <strong>Việt Dương</strong>. Last updated: 18 August 2026.
+      </p>
+      <p>
+        The app does not require an account and does not upload your music or personal identifiers
+        to developer-operated servers. It reads on-device audio via Android MediaStore (URI references only;
+        files are not copied into app storage). Favorites and playback preferences stay on the device.
+      </p>
+      <p>
+        Permissions used: audio/storage access to scan and play local files; notifications for media controls;
+        a media-playback foreground service so playback can continue in the background.
+        Android MediaSession may surface controls on the lock screen, notification shade, Bluetooth devices, and Android Auto.
+      </p>
+      <p>
+        This version does not include ads or third-party analytics SDKs.
+        Device backup (if enabled by you) may include local app data under your Google/OEM backup settings.
+      </p>
+      <p>
+        Contact: <a href="https://github.com/v13tdu0119">github.com/v13tdu0119</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
